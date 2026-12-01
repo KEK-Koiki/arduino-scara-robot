@@ -1,0 +1,24 @@
+subsystem,part,quantity,specification,reference_note
+Z axis,Smooth guide rod,4,10 mm diameter x 400 mm,Vertical guides
+Z axis,Lead screw and matching nut,1,8 mm diameter x 400 mm stock,Reference build trimmed screw to 380 mm
+Z axis,Linear ball bearing,4,10 mm bore,Arm carriage
+Z axis,Motor shaft coupler,1,5 mm to 8 mm,Stepper shaft to lead screw
+Drive,Closed-loop GT2 belt,1,200 mm x 6 mm,Joint 1
+Drive,Closed-loop GT2 belt,2,300 mm x 6 mm,Joints 1 and 2
+Drive,Closed-loop GT2 belt,2,400 mm x 6 mm,Joints 2 and 3
+Drive,Radial ball bearing (608),5,8 x 22 x 7 mm,Reference parts-list quantity
+Drive,Joint 1 radial ball bearing,1,35 mm ID x 47 mm OD,Thickness unspecified
+Drive,Joint 2 and 3 radial ball bearing,,30 mm ID x 42 mm OD,Verify count and thickness against CAD
+Drive,Joint 1 thrust ball bearing,,40 x 60 x 13 mm,Parts list gives one and assembly describes two
+Drive,Thrust ball bearing,2,35 x 52 x 12 mm,Listed count for the smaller size
+Fasteners,Bolts and nuts,,M3 M4 M5 assorted,Lengths depend on joint and CAD revision
+Fasteners,Intermediate pulley shaft hardware,1,M8 x 45 mm bolt with washer and locknut,Joint 1 example
+Fasteners,Idler hardware,,M5 x 35 mm bolt and nuts,Quantity depends on idler placement
+Mounting,Baseboard,1,20 mm wood in reference build,Reference uses countersunk mounting hardware
+Motion electronics,Stepper motor,4,NEMA 17,Reference uses a shorter motor body for the wrist
+Motion electronics,Stepper driver,4,A4988,Reference uses quarter-step resolution
+Motion electronics,Controller,1,Arduino Uno,Reference board
+Motion electronics,Expansion board,1,Arduino CNC shield,Reference shield
+Motion electronics,Homing microswitch,4,Mechanical limit switch,Joints 1 to 3 and Z
+Motion electronics,DC supply,1,12 V / 6 A reference recommendation,Motion electronics
+Wiring,Wire sleeves and cable ties,,,Size to cable bundles

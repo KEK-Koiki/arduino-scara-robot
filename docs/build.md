@@ -19,4 +19,6 @@ The photo shows the printed arm and base, vertical guide rods, and routed wiring
 
 ## Reference design
 
-The published design uses stepper-driven rotary joints and a lead-screw Z axis, with a servo gripper on the wrist. The build guide has the reference CAD, parts list, circuit diagram, and software downloads. [How To Mechatronics SCARA build guide](https://howtomechatronics.com/projects/scara-robot-how-to-build-your-own-arduino-based-robot/)
+The published design uses stepper-driven rotary joints and a lead-screw Z axis, with a servo gripper on the wrist. The build guide has the circuit diagram and assembly walkthrough. [How To Mechatronics SCARA build guide](https://howtomechatronics.com/projects/scara-robot-how-to-build-your-own-arduino-based-robot/)
+
+See the [motion-platform BOM](../hardware/README.md), [printed-parts inventory](../cad/README.md), and [software notes](../references/software.md).

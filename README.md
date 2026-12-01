@@ -25,6 +25,9 @@ The reference design uses a servo gripper. Our team selected the pictured AENBUS
 ## Project evidence
 
 - [Build photos and design notes](docs/build.md)
+- [Motion-platform bill of materials](hardware/README.md) and [downloadable CSV](hardware/bom.csv)
+- [Printed parts and reference CAD](cad/README.md)
+- [Reference software and controls](references/software.md)
 - [Motor commissioning log](docs/commissioning.md)
 
 ## Credits and source files
